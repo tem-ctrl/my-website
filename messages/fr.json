@@ -1,17 +1,17 @@
 {
 	"RootLayout": {
-		"title": "Gilbert Temgoua - Développeur web",
-		"description": "Développeur web en télétravail : applications web rapides et accessibles avec React, Next.js et TypeScript. Ancien lead front-end, disponible."
+		"title": "Gilbert Temgoua - Développeur Magento 2 & WooCommerce",
+		"description": "Développeur Magento 2 et WooCommerce pour agences e-commerce et enseignes en ligne. Disponible en freelance, sous-traitance et en télétravail."
 	},
 	"HomePage": {
-		"title": "Accueil - Gilbert Temgoua: Développeur web",
-		"description": "Développeur web en télétravail : applications web rapides et accessibles avec React, Next.js et TypeScript. Ancien lead front-end, disponible.",
+		"title": "Accueil - Gilbert Temgoua | Magento 2 & WooCommerce",
+		"description": "Développeur Magento 2 et WooCommerce, j’aide les agences et les enseignes en ligne à développer, maintenir et améliorer leurs plateformes e-commerce.",
 		"hero": {
-			"badge": "Disponible pour de nouvelles opportunités",
+			"badge": "Disponible en freelance et en télétravail",
 			"greeting": "Bonjour, je suis Gilbert Temgoua",
-			"headline": "Je crée des applications web rapides et soignées que les utilisateurs adorent.",
-			"rolePrefix": "Développeur web spécialisé en",
-			"intro": "Basé à Bafoussam, au Cameroun, je transforme des maquettes en produits rapides, accessibles et maintenables, et j’ai dirigé des équipes front-end pour le faire.",
+			"headline": "Solutions e-commerce Magento 2 & WooCommerce",
+			"rolePrefix": "Développeur e-commerce spécialisé en",
+			"intro": "J’aide les agences e-commerce et les enseignes en ligne à développer, maintenir et améliorer leurs plateformes Magento 2 / Adobe Commerce et WooCommerce, notamment avec Hyvä et ScandiPWA.",
 			"viewWork": "Voir mes projets",
 			"viewCv": "Voir mon CV",
 			"photoAlt": "Portrait de Gilbert Temgoua"
@@ -48,19 +48,19 @@
 			}
 		},
 		"cta": {
-			"title": "Un projet en tête ?",
-			"text": "Construisons ensemble quelque chose de remarquable. Je suis ouvert aux postes à temps plein, à temps partiel et en freelance, en télétravail ou sur site.",
-			"button": "Discutons-en"
+			"title": "Vous avez un problème technique ?",
+			"text": "Expliquez-moi ce qui ne fonctionne pas ou ce que vous souhaitez améliorer. Je suis disponible pour des projets freelance, la sous-traitance d’agences et des postes en télétravail.",
+			"button": "Discuter du problème"
 		},
-		"jobTitle": "Développeur Web"
+		"jobTitle": "Développeur Magento 2 & WooCommerce"
 	},
 	"AboutPage": {
 		"title": "A propos De Moi - Gilbert Temgoua",
-		"description": "Développeur web en télétravail : applications web rapides et accessibles avec React, Next.js et TypeScript. Ancien lead front-end, disponible.",
+		"description": "Développeur Magento 2 et WooCommerce pour les agences e-commerce et les enseignes en ligne, spécialisé dans les storefronts, la maintenance et les intégrations.",
 		"PageHeader": {
 			"simpleText": "A propos",
 			"primaryText": "de moi",
-			"tagline": "Je crée des sites web modernes et très attractifs, j'adore ce que je fais"
+			"tagline": "Développeur Magento 2 & WooCommerce pour les agences et les enseignes e-commerce"
 		},
 		"personalInfo": {
 			"name": "Prénom",
@@ -84,7 +84,7 @@
 			"availability": "Disponibilité",
 			"availabilityValue": "immédiate",
 			"jobtype": "Type d'emploi",
-			"jobtypeValue": "Plein temps, A temps partiel, Freelance",
+			"jobtypeValue": "Plein temps, temps partiel, freelance, sous-traitance",
 			"jobLocation": "Localisation",
 			"jobLocationValue": "Telétravail, en présentiel",
 			"relocateTo": "Souhaite se relocaliser",
@@ -101,7 +101,7 @@
 			}
 		},
 		"experience-2": {
-			"title": "Développeur web",
+			"title": "Développeur Magento 2 & WooCommerce",
 			"location": "Télétravail",
 			"place": "Scandiweb",
 			"description": {
@@ -165,11 +165,11 @@
 	},
 	"ProjectsPage": {
 		"title": "Projects - Gilbert Temgoua",
-		"description": "Découvrez quelques-uns de mes derniers projets de développement web, réalisés seul ou au sein d’une équipe.",
+		"description": "Découvrez mes projets Magento 2, Adobe Commerce, Hyvä, ScandiPWA et WooCommerce réalisés dans le cadre professionnel.",
 		"PageHeader": {
 			"primaryText": "PORTFOLIO",
 			"simpleText": "MON",
-			"tagline": "Les projets de développement web que j'ai réalisés avec soin"
+			"tagline": "Projets e-commerce professionnels et contributions techniques"
 		},
 		"filters": {
 			"all": "Tous",
@@ -196,7 +196,7 @@
 	},
 	"ContactPage": {
 		"title": "Contact - Gilbert Temgoua",
-		"description": "Je suis toujours ouvert aux suggestions, critiques, simples salutations ou offre d'emploi.",
+		"description": "Échangez avec Gilbert Temgoua au sujet d’un problème technique Magento 2, Adobe Commerce ou WooCommerce.",
 		"PageHeader": {
 			"primaryText": "moi",
 			"simpleText": "contactez",

@@ -9,7 +9,7 @@ import { Link } from '@/i18n/navigation';
 import { resumePath } from '@/lib/constants';
 import { PAGES } from '@/lib/routes';
 
-const ROLES = ['Next.js', 'React & TypeScript', 'Tailwind CSS', 'GraphQL APIs'];
+const ROLES = ['Magento 2', 'Adobe Commerce', 'Hyvä', 'ScandiPWA', 'WooCommerce'];
 
 // Number of trailing headline words rendered with the brand gradient
 const HIGHLIGHTED_WORDS = 3;

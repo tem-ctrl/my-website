@@ -1,17 +1,17 @@
 {
 	"RootLayout": {
-		"title": "Gilbert Temgoua - Web Developer",
-		"description": "Remote web developer building fast, accessible web apps with React, Next.js and TypeScript. Former front-end team lead, available now."
+		"title": "Gilbert Temgoua - Magento 2 & WooCommerce Developer",
+		"description": "Magento 2 and WooCommerce developer for e-commerce agencies and online retailers. Available for freelance, subcontracting and remote opportunities."
 	},
 	"HomePage": {
-		"title": "Home - Gilbert Temgoua",
-		"description": "Remote web developer building fast, accessible web apps with React, Next.js and TypeScript. Former front-end team lead, available now.",
+		"title": "Home - Gilbert Temgoua | Magento 2 & WooCommerce",
+		"description": "Magento 2 and WooCommerce developer helping agencies and online retailers build, maintain and improve e-commerce platforms.",
 		"hero": {
-			"badge": "Available for new opportunities",
+			"badge": "Available for freelance and remote opportunities",
 			"greeting": "Hi, I’m Gilbert Temgoua",
-			"headline": "I build fast, polished web apps people love to use.",
-			"rolePrefix": "Web Developer specialized in",
-			"intro": "Based in Bafoussam, Cameroon, I turn designs into fast, accessible and maintainable products, and I’ve led front-end teams doing it.",
+			"headline": "Magento 2 & WooCommerce e-commerce solutions",
+			"rolePrefix": "E-commerce developer specialized in",
+			"intro": "I help e-commerce agencies and online retailers develop, maintain and improve their Magento 2 / Adobe Commerce and WooCommerce platforms, including Hyvä and ScandiPWA.",
 			"viewWork": "View my work",
 			"viewCv": "View my CV",
 			"photoAlt": "Portrait of Gilbert Temgoua"
@@ -48,19 +48,19 @@
 			}
 		},
 		"cta": {
-			"title": "Have a project in mind?",
-			"text": "Let’s build something great together. I’m open to full-time, part-time and freelance roles, remote or onsite.",
-			"button": "Let’s talk"
+			"title": "Have a technical problem?",
+			"text": "Tell me what is not working or what you want to improve. I’m available for freelance projects, agency subcontracting and remote roles.",
+			"button": "Discuss the problem"
 		},
-		"jobTitle": "Web developer"
+		"jobTitle": "Magento 2 & WooCommerce Developer"
 	},
 	"AboutPage": {
 		"title": "About Me - Gilbert Temgoua",
-		"description": "Remote web developer building fast, accessible web apps with React, Next.js and TypeScript. Former front-end team lead, available now.",
+		"description": "Magento 2 and WooCommerce developer helping e-commerce agencies and online retailers with storefront development, maintenance and integrations.",
 		"PageHeader": {
 			"simpleText": "About",
 			"primaryText": "me",
-			"tagline": "I build well-crafted modern websites, I love what I do"
+			"tagline": "Magento 2 & WooCommerce developer for agencies and e-commerce retailers"
 		},
 		"personalInfo": {
 			"name": "First Name",
@@ -84,7 +84,7 @@
 			"availability": "Availability",
 			"availabilityValue": "immediate",
 			"jobtype": "Job type",
-			"jobtypeValue": "Full time, Part time, Freelance",
+			"jobtypeValue": "Full time, Part time, Freelance, Subcontracting",
 			"jobLocation": "Job location",
 			"jobLocationValue": "Fully remote, Onsite",
 			"relocateTo": "Willing to relocate to",
@@ -101,7 +101,7 @@
 			}
 		},
 		"experience-2": {
-			"title": "Web Developer",
+			"title": "Magento 2 & WooCommerce Developer",
 			"location": "Fully remote",
 			"place": "Scandiweb",
 			"description": {
@@ -165,11 +165,11 @@
 	},
 	"ProjectsPage": {
 		"title": "Projects - Gilbert Temgoua",
-		"description": "Discover some of the latest web development projects I built on my own or as part of a team.",
+		"description": "Explore Magento 2, Adobe Commerce, Hyvä, ScandiPWA and WooCommerce projects delivered through professional experience.",
 		"PageHeader": {
 			"primaryText": "PORTFOLIO",
 			"simpleText": "MY",
-			"tagline": "Web development projects I built with care"
+			"tagline": "Professional e-commerce projects and technical contributions"
 		},
 		"filters": {
 			"all": "All",
@@ -196,7 +196,7 @@
 	},
 	"ContactPage": {
 		"title": "Contact - Gilbert Temgoua",
-		"description": "I am always open to feedback, greetings and job offers.",
+		"description": "Discuss a Magento 2, Adobe Commerce or WooCommerce technical problem with Gilbert Temgoua.",
 		"PageHeader": {
 			"primaryText": "IN TOUCH",
 			"simpleText": "GET",

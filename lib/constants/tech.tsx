@@ -86,6 +86,10 @@ const techByName = (names: string[]) => TECH_STACK.filter(({ name }) => names.in
 
 export const SKILL_GROUPS: SkillGroup[] = [
 	{
+		key: 'cms',
+		items: techByName(['Magento 2', 'ScandiPWA', 'Hyvä', 'WordPress', 'WooCommerce', 'Akeneo']),
+	},
+	{
 		key: 'frontend',
 		items: techByName([
 			'Next.js',
@@ -116,10 +120,6 @@ export const SKILL_GROUPS: SkillGroup[] = [
 			'MySQL',
 			'PostgreSQL',
 		]),
-	},
-	{
-		key: 'cms',
-		items: techByName(['Magento 2', 'ScandiPWA', 'Hyvä', 'WordPress', 'WooCommerce', 'Akeneo']),
 	},
 	{
 		key: 'tools',

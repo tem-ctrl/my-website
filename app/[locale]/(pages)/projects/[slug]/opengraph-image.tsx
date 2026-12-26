@@ -13,7 +13,7 @@ import {
 	publicImageDataUrl,
 } from '@/lib/og';
 
-export const alt = 'Gilbert Temgoua - Web Developer project';
+export const alt = 'Gilbert Temgoua - Magento 2 & WooCommerce project';
 export const size = OG_SIZE;
 export const contentType = 'image/png';
 

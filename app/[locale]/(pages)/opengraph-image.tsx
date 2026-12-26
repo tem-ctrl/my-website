@@ -2,7 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 import { OG_SIZE, pageOgImage } from '@/lib/og';
 
-export const alt = 'Gilbert Temgoua, web developer';
+export const alt = 'Gilbert Temgoua, Magento 2 & WooCommerce developer';
 export const size = OG_SIZE;
 export const contentType = 'image/png';
 
